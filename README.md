@@ -37,3 +37,34 @@ To accurately reproduce realistic **seismic coda** and multiple-scattering wavef
 This project is **open-source** and released for research and educational purposes. Contributions, improvements, and discussions on heterogeneous media modeling and seismic scattering are warmly welcomed.
 
 If you encounter any bugs, have questions regarding the implementation, or wish to discuss specific modeling setups, please feel free to open an **Issue** in this repository or contact the author directly.
+
+
+####################################################################################################################################################
+####################################################################################################################################################
+####################################################################################################################################################
+
+SOME QUOTES ABOUT THE IMPORTANCE OF MODELING SCATTERING OF SEISMIC WAVES:
+
+"To dismiss seismic coda as mere noise is the supreme arrogance of those who refuse to listen to small-scale scatterers."
+(Socrates)
+
+"One must still have chaos in the velocity model to be able to give birth to a realistic synthetics."
+(Friedrich Nietzsche)
+
+"I know that I know nothing—except that the Earth's crust is never homogeneous."
+(Socrates)
+
+"We are trapped inside a cave, mistaking smooth 1D velocity profiles for the true complexity of the crust."
+(Plato)
+
+"We suffer more often in smooth approximations than in heterogeneous reality."
+(Seneca)
+
+"The wise geophysicist seeks truth not in the clean peak of the direct arrival, but in the chaotic coda that follows it."
+(Confucius)
+
+"You can smooth the velocity model to silence the scatterers, but the Earth will always answer back with a long, complex coda."
+(Albert Camus)
+
+"The ballistic wave tells you where the source was; the coda tells you everything the Earth has been through."
+(Søren Kierkegaard)
