@@ -53,7 +53,7 @@ conda activate heterogeneous-medium
 Once the environment is active, launch Jupyter Lab to explore the workflow or import the utilities directly into your Python scripts:
 
 ```bash
-jupyter lab Medium_I-v0.1.ipynb
+jupyter lab Uniform_Medium.ipynb
 ```
 
 ---
