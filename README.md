@@ -38,6 +38,12 @@ This project is **open-source** and released for research and educational purpos
 
 If you encounter any bugs, have questions regarding the implementation, or wish to discuss specific modeling setups, please feel free to open an **Issue** in this repository or contact the author directly.
 
+---
+
+## To cite
+
+Bracale et al 2025b - Simulation of multiple scattering of seismic waves: energy, displacement and its gradients (url)[(https://doi.org/10.1093/gji/ggaf504)]
+
 
 ####################################################################################################################################################
 ####################################################################################################################################################
