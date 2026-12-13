@@ -31,6 +31,32 @@ To accurately reproduce realistic **seismic coda** and multiple-scattering wavef
    In very extended domains or strongly scattering media, this geometric constraint can be somewhat relaxed. Because waves propagating toward distant boundaries undergo significant **geometric spreading** and **intrinsic/scattering attenuation** along the extended path, any residual spurious reflections returning from the boundaries will be strongly damped and negligible compared to the physical coda energy.
 
 ---
+## Installation & Environment Setup
+
+To ensure full reproducibility and avoid dependency conflicts, it is recommended to run the code inside a dedicated Conda environment.
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/bracalem/Heterogeneous-Medium.git
+cd Heterogeneous-Medium
+```
+
+### 2. Create and activate the Conda environment
+Use the provided `environment.yml` file to automatically install Python and all required scientific libraries (`numpy`, `scipy`, `matplotlib`, `tqdm`, `scikit-image`, `jupyterlab`):
+
+```bash
+conda env create -f environment.yml
+conda activate heterogeneous-medium
+```
+
+### 3. Usage
+Once the environment is active, launch Jupyter Lab to explore the workflow or import the utilities directly into your Python scripts:
+
+```bash
+jupyter lab Medium_I-v0.1.ipynb
+```
+
+---
 
 ## Contributing, Bug Reports & Contact
 
